@@ -1,6 +1,6 @@
 {
   "lockfile_version": "2",
-  "engine": ">=1.2,<2",
+  "engine": ">=1.3,<2",
   "packs": [
     {
       "id": "block-no-verify",
@@ -10,7 +10,7 @@
       "source": "https://github.com/open-coder-ai/chock-catalog",
       "source_commit": "38fb487f7768f3d5c06853a0d4a346587abec937",
       "source_ref": "38fb487f7768f3d5c06853a0d4a346587abec937",
-      "artifacts_sha256": "054b377f446354b22d7f2b5fb8e45182ae9e760e3712e2e3e36307a0bb00c9aa"
+      "artifacts_sha256": "e7f7d1c30974bed7e07cc55697675dae26b25752823fc24ffe46c3e2fbe2f658"
     },
     {
       "id": "protect-main-branch",
