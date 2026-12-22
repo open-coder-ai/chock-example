@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="https://raw.githubusercontent.com/open-coder-ai/chock/main/docs/assets/readme/cover-chock-example.png" alt="chock-example wordmark and mark on a dusk-blue background." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/open-coder-ai/chock/main/docs/assets/readme/cover-chock-example.png" alt="chock-example: a repository with Chock already adopted, one policy per layer, ready to read." width="100%"></p>
 
 </div>
 
@@ -33,7 +33,7 @@ Tiers: `commit` is a git hook or CI gate that exits non-zero. `in-agent` is the 
 
 ## Install
 
-chock 1.4.0 is on PyPI (`pip install chock==1.4.0`), and its tag `v1.4.0` is the engine commit this page describes. To install that exact commit instead (Python 3.11 or newer):
+chock is on PyPI (`pip install chock`, Python 3.11 or newer). To install the exact engine commit this page describes instead:
 
 ```bash
 pip install "chock @ git+https://github.com/open-coder-ai/chock@22c9da556d6f287c6a68597b2f83e36ca3fe7cc4"
