@@ -8,7 +8,7 @@
     },
     "copilot": {
       "level": "best-effort",
-      "basis": "live-run-partial",
+      "basis": "live-run",
       "witnessed": true,
       "at_commit": false
     },
